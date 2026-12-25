@@ -4,4 +4,4 @@ A power cost planner that shows which hours to run flexible work so it costs les
 
 [Open Loadshift](https://eyu108.github.io/loadshift/)
 
-Working prototype. Prices are real; sites and savings are simulated, before grid charges and taxes. Data sources are listed on the page. Built with AI-assisted development.
+Working prototype. Prices are real; sites and savings are simulated, before grid charges and taxes. Data sources are listed on the page. Built with integrated AI automation workflows.
